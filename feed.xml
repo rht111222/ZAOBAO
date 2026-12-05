@@ -10,6 +10,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>每日早报 2026-12-05</title>
+      <description>人民日报周六八版讲十五五开局与民生兜底，联合早报头条是黄仁勋听证会；科技保险前三季度保障9.9万亿元，MiniMax M4与Qwen4同日登场，中央经济工作会议在即。</description>
+      <pubDate>Sat, 05 Dec 2026 07:55:00 +0800</pubDate>
+      <guid isPermaLink="false">zaobao-2026-12-05</guid>
+      <enclosure url="https://rht111222.github.io/ZAOBAO/episodes/2026-12-05.mp3" length="16064064" type="audio/mpeg"/>
+      <itunes:duration>16:44</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>每日早报 2026-12-04</title>
       <description>人民日报解读（文献选编中册、宪法日、军委选人用人新规、金正恩访天津）、联合早报对比、11月PMI价格分项骤降、开放权重模型周（Gemini 4 Live、Amazon Ergo、MiniMax M4）、足球更正与预告。</description>
       <pubDate>Fri, 04 Dec 2026 07:55:00 +0800</pubDate>
