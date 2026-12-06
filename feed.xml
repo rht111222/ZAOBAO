@@ -10,6 +10,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>每日早报 2026-12-06</title>
+      <description>人民日报两篇十五五特稿为中央经济工作会议定调却只字不提消费；黄仁勋听证会证词二百六十次不记得不知道；美联储议息在即而美国十一月非农意外转负。</description>
+      <pubDate>Sun, 06 Dec 2026 07:55:00 +0800</pubDate>
+      <guid isPermaLink="false">zaobao-2026-12-06</guid>
+      <enclosure url="https://rht111222.github.io/ZAOBAO/episodes/2026-12-06.mp3" length="17077248" type="audio/mpeg"/>
+      <itunes:duration>17:47</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>每日早报 2026-12-05</title>
       <description>人民日报周六八版讲十五五开局与民生兜底，联合早报头条是黄仁勋听证会；科技保险前三季度保障9.9万亿元，MiniMax M4与Qwen4同日登场，中央经济工作会议在即。</description>
       <pubDate>Sat, 05 Dec 2026 07:55:00 +0800</pubDate>
