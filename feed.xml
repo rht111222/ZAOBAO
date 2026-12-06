@@ -10,6 +10,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>每日早报 2026-12-07</title>
+      <description>人民日报为中央经济工作会议定调因地制宜，美联储本周料加息25基点，珠海航展今日开幕，MiniMax M4跑上国产芯片，孟庆丰退休六年半被查。</description>
+      <pubDate>Mon, 07 Dec 2026 07:55:00 +0800</pubDate>
+      <guid isPermaLink="false">zaobao-2026-12-07</guid>
+      <enclosure url="https://rht111222.github.io/ZAOBAO/episodes/2026-12-07.mp3" length="16384896" type="audio/mpeg"/>
+      <itunes:duration>17:04</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>每日早报 2026-12-06</title>
       <description>人民日报两篇十五五特稿为中央经济工作会议定调却只字不提消费；黄仁勋听证会证词二百六十次不记得不知道；美联储议息在即而美国十一月非农意外转负。</description>
       <pubDate>Sun, 06 Dec 2026 07:55:00 +0800</pubDate>
