@@ -10,6 +10,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>每日早报 2026-12-09</title>
+      <description>顺差创历史新高但内需仍冷：11月出口增长三成、车市同比下滑两成；人民日报收官总结只讲增量，中央经济工作会议尚未见报；GPT-6.1 Terra与Nano Banana 3发布，后量子加密成新焦点。</description>
+      <pubDate>Wed, 09 Dec 2026 07:55:00 +0800</pubDate>
+      <guid isPermaLink="false">zaobao-2026-12-09</guid>
+      <enclosure url="https://rht111222.github.io/ZAOBAO/episodes/2026-12-09.mp3" length="16408512" type="audio/mpeg"/>
+      <itunes:duration>17:06</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>每日早报 2026-12-08</title>
       <description>政治局会议定调2027年经济工作：财政加“有效”、内需就业并列、稳市机制常态化；张国清兼任上海市委书记；11月外储跌破3.4万亿美元；科技看Gemini 4 Live与后量子加密八家联合声明。</description>
       <pubDate>Tue, 08 Dec 2026 07:55:00 +0800</pubDate>
