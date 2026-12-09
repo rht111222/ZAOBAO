@@ -10,6 +10,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>每日早报 2026-12-10</title>
+      <description>美联储加息25个基点、11月CPI与PPI拆解、人民日报年终经济盘点与财政有效二字、谷歌智能眼镜开售、阿里字节组织调整</description>
+      <pubDate>Thu, 10 Dec 2026 07:55:00 +0800</pubDate>
+      <guid isPermaLink="false">zaobao-2026-12-10</guid>
+      <enclosure url="https://rht111222.github.io/ZAOBAO/episodes/2026-12-10.mp3" length="16899840" type="audio/mpeg"/>
+      <itunes:duration>17:36</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>每日早报 2026-12-09</title>
       <description>顺差创历史新高但内需仍冷：11月出口增长三成、车市同比下滑两成；人民日报收官总结只讲增量，中央经济工作会议尚未见报；GPT-6.1 Terra与Nano Banana 3发布，后量子加密成新焦点。</description>
       <pubDate>Wed, 09 Dec 2026 07:55:00 +0800</pubDate>
