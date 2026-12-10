@@ -10,6 +10,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>每日早报 2026-12-11</title>
+      <description>中央经济工作会议通稿落版：从重点任务到六个重大问题，财政更加积极有效、货币明示降准降息、AI就业影响首次写入；入世25周年四版联动与欧盟多元化方案同日对照；科技三线分化：Claude Duet全面开放、小米与谷歌眼镜对撞、博通上修指引而Nscale园区停工。</description>
+      <pubDate>Fri, 11 Dec 2026 07:55:00 +0800</pubDate>
+      <guid isPermaLink="false">zaobao-2026-12-11</guid>
+      <enclosure url="https://rht111222.github.io/ZAOBAO/episodes/2026-12-11.mp3" length="14717952" type="audio/mpeg"/>
+      <itunes:duration>15:20</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>每日早报 2026-12-10</title>
       <description>美联储加息25个基点、11月CPI与PPI拆解、人民日报年终经济盘点与财政有效二字、谷歌智能眼镜开售、阿里字节组织调整</description>
       <pubDate>Thu, 10 Dec 2026 07:55:00 +0800</pubDate>
