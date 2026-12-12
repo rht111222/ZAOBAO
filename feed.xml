@@ -10,6 +10,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>每日早报 2026-12-13</title>
+      <description>人民日报出发日头版无赴美标题、评论员文章第二篇转型账口径追问；迈阿密峰会双方压预期，日本防卫费66.3万亿日元，银行理财11月缩水约1万亿；三家AI实验室同周踩刹车。</description>
+      <pubDate>Sun, 13 Dec 2026 07:55:00 +0800</pubDate>
+      <guid isPermaLink="false">zaobao-2026-12-13</guid>
+      <enclosure url="https://rht111222.github.io/ZAOBAO/episodes/2026-12-13.mp3" length="14010048" type="audio/mpeg"/>
+      <itunes:duration>14:36</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>每日早报 2026-12-12</title>
       <description>习近平赴迈阿密G20预热、中央经济工作会议落实链条与粮食增产结构；OpenAI发布GPT-6.3 Astra，Anthropic上调AI研发风险评级并推迟预训练。</description>
       <pubDate>Sat, 12 Dec 2026 07:55:00 +0800</pubDate>
