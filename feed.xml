@@ -10,6 +10,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>每日早报 2026-12-14</title>
+      <description>G20迈阿密今晚开幕，人民日报版面写成多边主场、双边议程缺席；财经版把银行风险写成主动换挡，PSL扩围六张网；OpenAI数学证明过机器检查，模型竞争转向分工计价。</description>
+      <pubDate>Mon, 14 Dec 2026 07:55:00 +0800</pubDate>
+      <guid isPermaLink="false">zaobao-2026-12-14</guid>
+      <enclosure url="https://rht111222.github.io/ZAOBAO/episodes/2026-12-14.mp3" length="15932160" type="audio/mpeg"/>
+      <itunes:duration>16:36</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>每日早报 2026-12-13</title>
       <description>人民日报出发日头版无赴美标题、评论员文章第二篇转型账口径追问；迈阿密峰会双方压预期，日本防卫费66.3万亿日元，银行理财11月缩水约1万亿；三家AI实验室同周踩刹车。</description>
       <pubDate>Sun, 13 Dec 2026 07:55:00 +0800</pubDate>
