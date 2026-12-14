@@ -10,6 +10,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>每日早报 2026-12-15</title>
+      <description>G20讲话上头版与向上平衡的顺差账、11月金融数据八成靠政府债与居民缩表、DeepSeek1214版与三家同日押注电脑操作代理。</description>
+      <pubDate>Tue, 15 Dec 2026 07:55:00 +0800</pubDate>
+      <guid isPermaLink="false">zaobao-2026-12-15</guid>
+      <enclosure url="https://rht111222.github.io/ZAOBAO/episodes/2026-12-15.mp3" length="16576128" type="audio/mpeg"/>
+      <itunes:duration>17:16</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>每日早报 2026-12-14</title>
       <description>G20迈阿密今晚开幕，人民日报版面写成多边主场、双边议程缺席；财经版把银行风险写成主动换挡，PSL扩围六张网；OpenAI数学证明过机器检查，模型竞争转向分工计价。</description>
       <pubDate>Mon, 14 Dec 2026 07:55:00 +0800</pubDate>
