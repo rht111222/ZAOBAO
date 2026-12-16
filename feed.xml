@@ -10,6 +10,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>每日早报 2026-12-17</title>
+      <description>习特晚宴芯片与台湾表述未落纸、停战延期未宣布，评论员系列收官未正面回应银行风险，联合早报与华尔街日报对照，谷歌安全模型分层发布。</description>
+      <pubDate>Thu, 17 Dec 2026 07:55:00 +0800</pubDate>
+      <guid isPermaLink="false">zaobao-2026-12-17</guid>
+      <enclosure url="https://rht111222.github.io/ZAOBAO/episodes/2026-12-17.mp3" length="17251200" type="audio/mpeg"/>
+      <itunes:duration>17:58</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>每日早报 2026-12-16</title>
       <description>11月数据三项全低于预测、固投降幅走阔；联合早报正文经live browser补读三篇全文，路透华尔街日报看G20礼遇与出口独撑；英伟达暂停对华合规芯片发货，海光深算四号披露参数。</description>
       <pubDate>Wed, 16 Dec 2026 07:55:00 +0800</pubDate>
