@@ -10,6 +10,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>每日早报 2026-12-20</title>
+      <description>人民日报外交定调占满头版、绍兴居民自筹更新显财政紧约束；联合早报信号阅读与路透LPR想松不能松；Anthropic封锁预训练研究、OpenAI自曝监督失灵。</description>
+      <pubDate>Sun, 20 Dec 2026 07:55:00 +0800</pubDate>
+      <guid isPermaLink="false">zaobao-2026-12-20</guid>
+      <enclosure url="https://rht111222.github.io/ZAOBAO/episodes/2026-12-20.mp3" length="14717952" type="audio/mpeg"/>
+      <itunes:duration>15:20</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>每日早报 2026-12-19</title>
       <description>农村会议定调2027年守底线，日本安保预算与人民币国际化的外媒视角，Gemini Helium与GPT-Live-1.2同日发布。</description>
       <pubDate>Sat, 19 Dec 2026 07:55:00 +0800</pubDate>
