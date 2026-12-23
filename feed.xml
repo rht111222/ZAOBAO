@@ -10,6 +10,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>每日早报 2026-12-24</title>
+      <description>中美休战延长六个月与芯片法案并行，房地产进入存量时期，美国核心PCE创三年新高，资产配置无变化。</description>
+      <pubDate>Thu, 24 Dec 2026 07:55:00 +0800</pubDate>
+      <guid isPermaLink="false">zaobao-2026-12-24</guid>
+      <enclosure url="https://rht111222.github.io/ZAOBAO/episodes/2026-12-24.mp3" length="14423040" type="audio/mpeg"/>
+      <itunes:duration>15:01</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>每日早报 2026-12-23</title>
       <description>芯片法案送达时钟决定口袋否决窗口；人民日报头版直陈内需不足；A股算力链放量退潮，美国信心骤降，今晚PCE定方向。资产配置无变化。</description>
       <pubDate>Wed, 23 Dec 2026 07:55:00 +0800</pubDate>
